@@ -12,19 +12,19 @@ Manual sprays need a person, and timer-based fresheners spray whether or not any
 | 2 | What is an automatic perfume dispenser? | Sprays perfume automatically when a person enters a room | | ✅ | |
 | 3 | How many sprays per entry? | Two pump presses | | | ✅ |
 | 4 | Which mode do you prefer? | Automatic, with a manual test button | ✅ | | |
-| 5 | Any safety measures needed? | Flyback diode, short solenoid pulses, liquid kept away from electronics | | ✅ | |
+| 5 | Any safety measures needed? | Yes (Flyback diode, short solenoid pulses, liquid kept away from electronics) | | ✅ | |
 | 6 | How is the bottle pressed? | Solenoid and linkage arm on a pump-type bottle | | ✅ | |
 | 7 | Which power source is used? | External 12V, stepped down to 5V | | | ✅ |
 | 8 | Can it tell entry from exit? | Yes, using two IR sensors and their trigger order | | ✅ | |
 | 9 | What should be the sensing range? | 2 to 30 cm across the doorway | | | ✅ |
-| 10 | How much accuracy is expected? | 9 of 10 entries sprayed; 9 of 10 exits ignored | | | ✅ |
-| 11 | Which controller and trigger? | ESP32, then MOSFET, then solenoid | | ✅ | |
-| 12 | How often can it spray? | 15-second cooldown | | | ✅ |
-| 13 | Which casing material? | 3D-printed PETG/PLA or acrylic | ✅ | | |
-| 14 | What maintenance is needed? | Modular design, labelled wiring, easy refill | ✅ | | |
-| 15 | Legal and ethical considerations? | Skin-safe fragrance, away from flames, never aimed at people | ✅ | | |
-| 16 | What should be the weight? | Under 500 g | | | ✅ |
-| 17 | Which portability method? | Compact casing with battery option | ✅ | | |
+| 10 | Which controller and trigger? | ESP32, then MOSFET, then solenoid | | ✅ | |
+| 11 | How often can it spray? | 15-second cooldown | | | ✅ |
+| 12 | Which casing material? | 3D-printed PETG/PLA or acrylic | ✅ | | |
+| 13 | What maintenance is needed? | Modular design, labelled wiring, easy refill | ✅ | | |
+| 14 | Legal and ethical considerations? | Skin-safe fragrance, away from flames, never aimed at people | ✅ | | |
+| 15 | What should be the weight? | Under 500 g | | | ✅ |
+| 16 | Which portability method? | Compact casing with battery option | ✅ | | |
+
 
 ---
 
